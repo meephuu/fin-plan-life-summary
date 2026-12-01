@@ -43,9 +43,11 @@
 - [x] ตั้ง `floatingPanel` (ใช้ตาราง z/t/χ² ไหม / แท็บของวิชานี้ / `null`)
 - [x] ลบบทตัวอย่าง `00-getting-started`, `01-widgets` และ widget สถิติที่ไม่ใช้
 - [x] กรอก TODO ใน `CLAUDE.md` (เหลือแค่ "ข้อสอบเก่าเน้น" – ยังไม่มีข้อสอบเก่า)
-- [ ] GitHub: Settings → Pages → Source: GitHub Actions
+- [x] GitHub: Settings → Pages → Source: GitHub Actions (เปิดผ่าน `gh api` แล้ว)
 
 ## บันทึกงานล่าสุด
+
+**2026-12-01 · ขึ้น GitHub + Pages** – repo https://github.com/meephuu/fin-plan-life-summary (public) · เว็บ https://meephuu.github.io/fin-plan-life-summary/ · push `main` แล้ว Actions build + deploy อัตโนมัติ (รอบแรกผ่าน) · `gh` ในเครื่องล็อกอินเป็น meephuu ใช้ push ตรงได้เลย ไม่ต้องทำ bundle
 
 **2026-12-01 · Quiz เสร็จ = ทุกหน้าในเว็บครบ** – 68 ข้อ 5 ชุดตามภาค (12/10/16/18/12) แต่งจากสรุปในเว็บ ไม่ใช่ข้อสอบเก่า · เฉลยกระจาย a12 b18 c21 d17
 - เพิ่มฟิลด์ `explain` (HTML, ไม่บังคับ) ใน `Quiz.tsx` แสดงกล่องสีทองใต้ตัวเลือกหลังตอบ/ดูเฉลย
