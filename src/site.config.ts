@@ -344,6 +344,16 @@ export const CHAPTERS: Chapter[] = [
     Content: lazy(() => import('./chapters/cheat-sheet/content.mdx')),
   },
   {
+    id: 'exercises',
+    no: 'E',
+    group: 'extra',
+    title: 'End-of-Chapter Exercises',
+    subtitle: 'แบบฝึกหัดท้ายบท',
+    source: 'myCourseVille (CUGE2604365) · src/chapters/exercises/questions.json',
+    blurb: 'แบบฝึกหัดท้ายบทจาก myCourseVille ครบทั้ง 12 Chapter พร้อมเฉลยและคำอธิบาย',
+    Content: lazy(() => import('./chapters/exercises/content.mdx')),
+  },
+  {
     id: 'quiz',
     no: 'Q',
     group: 'extra',

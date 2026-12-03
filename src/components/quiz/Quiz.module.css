@@ -336,3 +336,14 @@
   border-radius: 8px;
   background: #fff;
 }
+
+/* "เฉลยทุกข้อ" / "เฉลยทั้งชุด" */
+.reveal {
+  border-color: color-mix(in srgb, var(--tip) 55%, var(--border));
+  color: var(--tip);
+  font-weight: 600;
+}
+.reveal:hover:not(:disabled) {
+  border-color: var(--tip);
+  background: var(--tip-soft);
+}

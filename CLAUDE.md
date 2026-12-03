@@ -44,6 +44,7 @@
 **กติกาสอบ:** ปรนัย 4 ตัวเลือก 60 ข้อ 1.5 ชม. · **ห้ามเครื่องคิดเลขทุกประเภท · ห้ามนำโน้ตเข้า** (ไฟล์ `..\FIN-PLAN-LIFE-Exam-Rules.png`) → หน้า `cheat-sheet` เป็นหน้าทบทวน ไม่ใช่โน้ตเข้าห้องสอบ, ตัวอย่างคำนวณควรเป็นเลขที่คิดในหัวได้
 **เป้าหมายเจ้าของ:** วิชาเกรด **S/U** ต้องได้แค่**เกิน 50%** (30+ จาก 60 ข้อ) ก็ผ่าน → ไม่ต้องการคะแนนสูง ขี้เกียจอ่านเยอะ จำไม่หมด ขอแค่พอเข้าใจ
 **ข้อสอบเก่าเน้น:** TODO
+**แบบฝึกหัดท้ายบท (myCourseVille คอร์ส 70743, ต้องล็อกอิน):** 12 Chapter 76 ข้อ อยู่หน้า `exercises` · เฉลย Ch.1–11 = คำตอบที่เจ้าของส่งได้คะแนนเต็ม (ระบบตรวจแล้ว) · Ch.12 ยังไม่ส่ง เฉลยจากสไลด์บท 23 · Chapter ในคอร์ส ≠ เลขบทในเว็บ (map ไว้ใน `topic` ของแต่ละชุด)
 
 ## สไตล์เนื้อหา (ใช้เหมือนกันทุกบท – เปิดบทที่เขียนเสร็จแล้วดูเป็นแบบก่อนเขียนบทใหม่)
 
@@ -75,7 +76,7 @@ src/chapters/<folder>/content.mdx   เนื้อหาแต่ละบท
 src/components/content/             Callout(Def/Example/Warn/Tip), Solution, Compare, Figure, mdxComponents.ts ← ลงทะเบียน component ให้ MDX ที่นี่
 src/components/interactive/         Widget/Controls/ButtonRow/Readout/PlotCanvas, Slider, ExampleWidget (แบบสำหรับ widget ใหม่ · ลบ widget สถิติแล้ว)
 src/components/panel/               FloatingPanel + PanelParts, statTables (z/t/χ²), exampleTab (วิชานี้ตั้ง floatingPanel = null ไว้ก่อน)
-src/components/quiz/                Quiz (โจทย์ใน src/chapters/quiz/questions.json, รูปใน src/assets/quiz/)
+src/components/quiz/                Quiz (createBank → หน้า Quiz: src/chapters/quiz/questions.json · หน้าแบบฝึกหัดท้ายบท: src/chapters/exercises/questions.json · รูปใน src/assets/quiz/) · ทั้งสองหน้ามีปุ่ม "เฉลยทุกข้อ"/"เฉลยทั้งชุด"
 src/components/layout/              AppShell, PageSearch, ChapterMenu, TableOfContents, ChapterHeader, ReadingPosition, ReadingProgress
 src/lib/                            math, plot (drawFrame/drawMarker/cssVar/withAlpha), hooks (useCanvas, hash routing), random, readingPosition
 src/styles/themes.ts                preset สี + สร้าง CSS ธีม (สีทั้งหมดเป็น hex)

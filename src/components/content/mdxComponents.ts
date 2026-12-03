@@ -1,6 +1,6 @@
 import type { MDXComponents } from 'mdx/types'
 import { ExampleWidget } from '../interactive/ExampleWidget'
-import { QuizOverview, QuizSet } from '../quiz/Quiz'
+import { ExerciseOverview, ExerciseSet, QuizOverview, QuizSet } from '../quiz/Quiz'
 import { Callout, Def, Example, Tip, Warn } from './Callout'
 import { Compare, CompareItem } from './Compare'
 import { Figure } from './Figure'
@@ -24,6 +24,9 @@ export const mdxComponents: MDXComponents = {
   // quiz page
   QuizOverview,
   QuizSet,
+  // end-of-chapter exercises page
+  ExerciseOverview,
+  ExerciseSet,
   // widgets
   ExampleWidget,
 }
