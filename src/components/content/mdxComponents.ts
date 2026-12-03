@@ -1,6 +1,7 @@
 import type { MDXComponents } from 'mdx/types'
 import { ExampleWidget } from '../interactive/ExampleWidget'
 import { ExerciseOverview, ExerciseSet, QuizOverview, QuizSet } from '../quiz/Quiz'
+import { ChapterColor } from './ChapterColor'
 import { Callout, Def, Example, Tip, Warn } from './Callout'
 import { Compare, CompareItem } from './Compare'
 import { Figure } from './Figure'
@@ -21,6 +22,7 @@ export const mdxComponents: MDXComponents = {
   Compare,
   CompareItem,
   Figure,
+  ChapterColor,
   // quiz page
   QuizOverview,
   QuizSet,
